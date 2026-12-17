@@ -139,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/shivam0786743/leetcode-sloutions-in-c-/tree/master/0070-climbing-stairs) |
+| [0231-power-of-two](https://github.com/shivam0786743/leetcode-sloutions-in-c-/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/shivam0786743/leetcode-sloutions-in-c-/tree/master/0509-fibonacci-number) |
 ## Dynamic Programming
 |  |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/shivam0786743/leetcode-sloutions-in-c-/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/shivam0786743/leetcode-sloutions-in-c-/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
@@ -182,4 +184,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/shivam0786743/leetcode-sloutions-in-c-/tree/master/0387-first-unique-character-in-a-string) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/shivam0786743/leetcode-sloutions-in-c-/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
