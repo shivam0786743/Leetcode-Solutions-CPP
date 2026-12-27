@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/shivam0786743/leetcode-sloutions-in-c-/tree/master/1004-max-consecutive-ones-iii) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/shivam0786743/leetcode-sloutions-in-c-/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/shivam0786743/leetcode-sloutions-in-c-/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [3842-toggle-light-bulbs](https://github.com/shivam0786743/leetcode-sloutions-in-c-/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/shivam0786743/leetcode-sloutions-in-c-/tree/master/0387-first-unique-character-in-a-string) |
 | [0692-top-k-frequent-words](https://github.com/shivam0786743/leetcode-sloutions-in-c-/tree/master/0692-top-k-frequent-words) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/shivam0786743/leetcode-sloutions-in-c-/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [3842-toggle-light-bulbs](https://github.com/shivam0786743/leetcode-sloutions-in-c-/tree/master/3842-toggle-light-bulbs) |
 ## Tree
 |  |
 | ------- |
@@ -80,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/shivam0786743/leetcode-sloutions-in-c-/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/shivam0786743/leetcode-sloutions-in-c-/tree/master/0347-top-k-frequent-elements) |
 | [0692-top-k-frequent-words](https://github.com/shivam0786743/leetcode-sloutions-in-c-/tree/master/0692-top-k-frequent-words) |
+| [3842-toggle-light-bulbs](https://github.com/shivam0786743/leetcode-sloutions-in-c-/tree/master/3842-toggle-light-bulbs) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -190,4 +193,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/shivam0786743/leetcode-sloutions-in-c-/tree/master/0231-power-of-two) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/shivam0786743/leetcode-sloutions-in-c-/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
