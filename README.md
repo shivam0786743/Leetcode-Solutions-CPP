@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/shivam0786743/leetcode-sloutions-in-c-/tree/master/0005-longest-palindromic-substring) |
 | [0387-first-unique-character-in-a-string](https://github.com/shivam0786743/leetcode-sloutions-in-c-/tree/master/0387-first-unique-character-in-a-string) |
 | [0692-top-k-frequent-words](https://github.com/shivam0786743/leetcode-sloutions-in-c-/tree/master/0692-top-k-frequent-words) |
+| [3894-traffic-signal-color](https://github.com/shivam0786743/leetcode-sloutions-in-c-/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
 | ------- |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/shivam0786743/leetcode-sloutions-in-c-/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/shivam0786743/leetcode-sloutions-in-c-/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/shivam0786743/leetcode-sloutions-in-c-/tree/master/0509-fibonacci-number) |
+| [3894-traffic-signal-color](https://github.com/shivam0786743/leetcode-sloutions-in-c-/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -197,4 +199,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/shivam0786743/leetcode-sloutions-in-c-/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/shivam0786743/leetcode-sloutions-in-c-/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
